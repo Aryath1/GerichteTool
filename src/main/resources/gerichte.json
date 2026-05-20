@@ -3,20 +3,20 @@
     {
       "id": 1,
       "name": "Spaghetti Bolognese",
-      "Beschreibung": "Ein klassisches italienisches Gericht mit einer herzhaften Fleischsauce, serviert über Spaghetti.",
+      "Beschreibung": "Ein klassisches italienisches Gericht mit einer herzhaften Fleischsauce, serviert Ueber Spaghetti.",
       "Zutaten": [
         "Spaghetti",
         "Hackfleisch",
         "Tomatensauce",
         "Zwiebeln",
         "Knoblauch",
-        "Kräuter"
+        "Kraeuter"
       ],
       "Zubereitung": [
         "Die Spaghetti nach Packungsanweisung kochen.",
         "In einer Pfanne das Hackfleisch anbraten, bis es braun ist.",
-        "Zwiebeln und Knoblauch hinzufügen und weiter braten, bis sie weich sind.",
-        "Die Tomatensauce und Kräuter hinzufügen, gut umrühren und köcheln lassen, bis die Sauce dick ist."
+        "Zwiebeln und Knoblauch hinzufuegen und weiter braten, bis sie weich sind.",
+        "Die Tomatensauce und Kraeuter hinzufuegen, gut umruehren und koecheln lassen, bis die Sauce dick ist."
       ],
       "Dauer": "45 Min"
     },
@@ -26,32 +26,32 @@
       "Beschreibung": "Gekochte Nudeln Gebraten in Ei und Speck",
       "Zutaten": [
         "Nudeln",
-        "Speckwürfel",
+        "Speckwuerfel",
         "Ei",
-        "Gewürze"
+        "Gewuerze"
       ],
       "Zubereitung": [
         "Nudeln laut Packungsbeilage Kochen.",
-        "Nach dem abtropfen, Nudeln mit Ei und Speck in der Pfanne Anbraten und Würzen."
+        "Nach dem abtropfen, Nudeln mit Ei und Speck in der Pfanne Anbraten und Wuerzen."
       ],
       "Dauer": "45Min"
     },
     {
       "id": 3,
       "name": "Wraps",
-      "Beschreibung": "Gefüllte Tortillas",
+      "Beschreibung": "Gefuellte Tortillas",
       "Zutaten": [
         "Tortillas",
         "Fleisch nach Wunsch",
         "Paprika",
-        "Soße nach Wahl",
+        "Sauce nach Wahl",
         "Gurke",
-        "Streukäse",
-        "Gewürze",
+        "Streukaese",
+        "Gewuerze",
         "Zwiebeln"
       ],
       "Zubereitung": [
-        "Fleisch Anbraten, Gemüse schneiden",
+        "Fleisch Anbraten, Gemuese schneiden",
         "Wrap mit den Beilagen belegen, zusammen rollen und in der Pfanne Anbraten oder im Kontaktgrill erhitzen."
       ],
       "Dauer": "45Min"

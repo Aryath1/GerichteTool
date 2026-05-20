@@ -1,0 +1,60 @@
+{
+  "Gerichte": [
+    {
+      "id": 1,
+      "name": "Spaghetti Bolognese",
+      "Beschreibung": "Ein klassisches italienisches Gericht mit einer herzhaften Fleischsauce, serviert Ueber Spaghetti.",
+      "Zutaten": [
+        "Spaghetti",
+        "Hackfleisch",
+        "Tomatensauce",
+        "Zwiebeln",
+        "Knoblauch",
+        "Kraeuter"
+      ],
+      "Zubereitung": [
+        "Die Spaghetti nach Packungsanweisung kochen.",
+        "In einer Pfanne das Hackfleisch anbraten, bis es braun ist.",
+        "Zwiebeln und Knoblauch hinzufuegen und weiter braten, bis sie weich sind.",
+        "Die Tomatensauce und Kraeuter hinzufuegen, gut umruehren und koecheln lassen, bis die Sauce dick ist."
+      ],
+      "Dauer": "45 Min"
+    },
+    {
+      "id": 2,
+      "name": "Nudeln mit Ei und Speck",
+      "Beschreibung": "Gekochte Nudeln Gebraten in Ei und Speck",
+      "Zutaten": [
+        "Nudeln",
+        "Speckwuerfel",
+        "Ei",
+        "Gewuerze"
+      ],
+      "Zubereitung": [
+        "Nudeln laut Packungsbeilage Kochen.",
+        "Nach dem abtropfen, Nudeln mit Ei und Speck in der Pfanne Anbraten und Wuerzen."
+      ],
+      "Dauer": "45Min"
+    },
+    {
+      "id": 3,
+      "name": "Wraps",
+      "Beschreibung": "Gefuellte Tortillas",
+      "Zutaten": [
+        "Tortillas",
+        "Fleisch nach Wunsch",
+        "Paprika",
+        "Sauce nach Wahl",
+        "Gurke",
+        "Streukaese",
+        "Gewuerze",
+        "Zwiebeln"
+      ],
+      "Zubereitung": [
+        "Fleisch Anbraten, Gemuese schneiden",
+        "Wrap mit den Beilagen belegen, zusammen rollen und in der Pfanne Anbraten oder im Kontaktgrill erhitzen."
+      ],
+      "Dauer": "45Min"
+    }
+  ]
+}
