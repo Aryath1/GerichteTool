@@ -1,6 +1,20 @@
 {
   "Gerichte": [
     {
+      "id": 0,
+      "name": "",
+      "Beschreibung": "",
+      "Zutaten": [
+        "",
+        ""
+      ],
+      "Zubereitung": [
+        "",
+        ""
+      ],
+      "Dauer": ""
+    },
+    {
       "id": 1,
       "name": "Spaghetti Bolognese",
       "Beschreibung": "Ein klassisches italienisches Gericht mit einer herzhaften Fleischsauce, serviert Ueber Spaghetti.",
@@ -13,10 +27,7 @@
         "Kraeuter"
       ],
       "Zubereitung": [
-        "Die Spaghetti nach Packungsanweisung kochen.",
-        "In einer Pfanne das Hackfleisch anbraten, bis es braun ist.",
-        "Zwiebeln und Knoblauch hinzufuegen und weiter braten, bis sie weich sind.",
-        "Die Tomatensauce und Kraeuter hinzufuegen, gut umruehren und koecheln lassen, bis die Sauce dick ist."
+        "Die Spaghetti nach Packungsanweisung kochen, \nIn einer Pfanne das Hackfleisch anbraten, bis es braun ist, \nZwiebeln und Knoblauch hinzufuegen und weiter braten, bis sie weich sind, \nDie Tomatensauce und Kraeuter hinzufuegen, gut umruehren und koecheln lassen, bis die Sauce dick ist."
       ],
       "Dauer": "45 Min"
     },
@@ -31,8 +42,7 @@
         "Gewuerze"
       ],
       "Zubereitung": [
-        "Nudeln laut Packungsbeilage Kochen.",
-        "Nach dem abtropfen, Nudeln mit Ei und Speck in der Pfanne Anbraten und Wuerzen."
+        "Nudeln laut Packungsbeilage Kochen, \nNach dem abtropfen, Nudeln mit Ei und Speck in der Pfanne Anbraten und Wuerzen."
       ],
       "Dauer": "45Min"
     },
@@ -51,10 +61,70 @@
         "Zwiebeln"
       ],
       "Zubereitung": [
-        "Fleisch Anbraten, Gemuese schneiden",
-        "Wrap mit den Beilagen belegen, zusammen rollen und in der Pfanne Anbraten oder im Kontaktgrill erhitzen."
+        "Fleisch Anbraten, Gemuese schneiden, \nWrap mit den Beilagen belegen, zusammen rollen und in der Pfanne Anbraten oder im Kontaktgrill erhitzen."
       ],
       "Dauer": "45Min"
+    },
+    {
+      "id": 4,
+      "name": "Chicken Wings mit Kraeuter Baguette",
+      "Beschreibung": "Knusprige Chicken Wings mit einem leckeren Kraeuter Baguette als Beilage.",
+      "Zutaten": [
+        "Chicken Wings",
+        "Kraeuter Baguette"
+      ],
+      "Zubereitung": [
+        "Die Chicken Wings in Airfryer im Programm Bake 40 Minuten Garen, \nDas Kraeuter Baguette im Airfryer auf Bake 8 Minuten Erhitzen."
+      ],
+      "Dauer": "40 Min"
+    },
+    {
+      "id": 5,
+      "name": "Ofekartoffeln mit Kraeuterquark",
+      "Beschreibung": "Knusprige Ofenkartoffeln serviert mit einem erfrischenden Kraeuterquark als Dip.",
+      "Zutaten": [
+        "Kartoffeln",
+        "Quark",
+        "Kraeuter",
+        "Gewuerze"
+      ],
+      "Zubereitung": [
+        "Die kartoffeln in Alufolie wickeln und im Airfryer auf Roast 40 Minuten Garen, \nDen Quark mit den Kraeutern und Gewuerzen vermischen und als Dip zu den Ofenkartoffeln servieren."
+      ],
+      "Dauer": "40 Min"
+    },
+    {
+      "id": 6,
+      "name": "Cordon Bleu mit Kartoffelecken",
+      "Beschreibung": "Knuspriges Cordon Bleu serviert mit leckeren Kartoffelecken als Beilage.",
+      "Zutaten": [
+        "Kartoffeln",
+        "Cordon Bleu",
+        "Dip nach Wahl"
+      ],
+      "Zubereitung": [
+        "Die Kartoffeln in Spalten schneiden, mit Oel und Gewuerzen vermischen und im Airfryer auf Roast 30 Minuten Garen, \nDas Cordon Bleu in der Pfanne oder im Airfryer auf Bake 30 Minuten Garen, bis es goldbraun und knusprig ist."
+      ],
+      "Dauer": "30 Min"
+    },
+    {
+      "id": 7,
+      "name": "Lasagne",
+      "Beschreibung": "Ein klassisches italienisches Gericht, bestehend aus Schichten von Nudelplatten, Fleischsauce und Kaese, gebacken bis zur Perfektion.",
+      "Zutaten": [
+        "Lasagneplatten",
+        "Hackfleisch",
+        "Tomatensauce",
+        "Creme Fraiche",
+        "Kaese",
+        "Zwiebeln",
+        "Knoblauch",
+        "Kraeuter"
+      ],
+      "Zubereitung": [
+        "Das Hackfleisch anbraten, bis es braun ist, dann Zwiebeln und Knoblauch hinzufuegen und weiter braten, bis sie weich sind, \nDie Tomatensauce und Kraeuter hinzufuegen, gut umruehren und koecheln lassen, bis die Sauce dick ist, \nDie Sauce abwechselnd mit den Lasagneplatten Schichten, \nAuf der letzten schicht Creme Fraiche verteilen und mit Streukäse bestreuen."
+      ],
+      "Dauer": "60 Min"
     }
   ]
 }

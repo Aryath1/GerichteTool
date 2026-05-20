@@ -12,14 +12,19 @@ import java.util.stream.Collectors;
 
 public class Main {
     public static void main(String[] args) {
+        // JSON Mapper für das Parsen der Datei.
         ObjectMapper objectMapper = new ObjectMapper();
 
         // Anzahl der Tage, fuer die Gerichte ausgewaehlt werden sollen.
         int anzahlTage = 2;
 
+        // Startet Laden + Auswahl in einem zentralen Ablauf.
         loadJson(objectMapper, anzahlTage);
     }
 
+    /**
+     * Laedt die JSON Datei aus dem Ressourcenordner und startet die Auswahl-Logik.
+     */
     private static void loadJson(ObjectMapper objectMapper, int anzahlTage) {
         try (InputStream inputStream = Main.class.getResourceAsStream("/gerichte.json")) {
             if (inputStream == null) {
@@ -33,33 +38,50 @@ public class Main {
         }
     }
 
+    /**
+     * Prueft Eingaben, waehlt zufaellige Gerichte ohne Duplikate und gibt sie aus.
+     */
     private static void selectionLogic(ObjectMapper objectMapper, int anzahlTage, InputStream inputStream) throws IOException {
         List<Gericht> alleGerichte = ladeGerichte(objectMapper, inputStream);
-        int anzahlGerichte = alleGerichte.size();
-        System.out.println("Geladene Gerichte gesamt: " + anzahlGerichte);
 
+        // Beispiel-Eintrag mit ID 0 bleibt in der JSON, wird aber fuer die Auswahl ignoriert.
+        List<Gericht> auswahlGerichte = alleGerichte.stream()
+                .filter(gericht -> gericht != null && gericht.id != 0)
+                .toList();
+
+        int anzahlGerichte = auswahlGerichte.size();
+        System.out.println("Geladene Gerichte gesamt (ohne Beispiel): " + anzahlGerichte);
+
+        // Schutz gegen ungueltige Tagesanzahl.
         if (anzahlTage <= 0) {
             System.out.println("Fehler: Die Anzahl der Tage muss groesser als 0 sein.");
             return;
         }
 
+        // Es duerfen nicht mehr Tage als verfuegbare, auswählbare Gerichte angefragt werden.
         if (anzahlTage > anzahlGerichte) {
-            System.out.println("Fehler: Es wurden " + anzahlTage + " Tage angefragt, aber nur " + anzahlGerichte + " Gerichte gefunden.");
+            System.out.println("Fehler: Es wurden " + anzahlTage + " Tage angefragt, aber nur " + anzahlGerichte + " Gerichte verfuegbar.");
             return;
         }
 
-        List<Gericht> auswahl = waehleZufaelligeGerichte(alleGerichte, anzahlTage, new Random());
+        List<Gericht> auswahl = waehleZufaelligeGerichte(auswahlGerichte, anzahlTage, new Random());
         System.out.println("Ausgewaehlte Tage: " + auswahl.size());
 
         String ausgabe = erstelleAusgabe(auswahl);
         System.out.println(ausgabe);
     }
 
+    /**
+     * Liest aus dem JSON Root-Objekt die Liste unter dem Feld "Gerichte".
+     */
     private static List<Gericht> ladeGerichte(ObjectMapper objectMapper, InputStream inputStream) throws IOException {
         JsonNode root = objectMapper.readTree(inputStream);
         return objectMapper.convertValue(root.get("Gerichte"), new TypeReference<>() {});
     }
 
+    /**
+     * Waehlt eine feste Anzahl zufaelliger Gerichte ohne Wiederholung aus.
+     */
     private static List<Gericht> waehleZufaelligeGerichte(List<Gericht> gerichte, int anzahlTage, Random random) {
         if (anzahlTage <= 0 || gerichte == null || gerichte.isEmpty()) {
             return List.of();
@@ -69,12 +91,17 @@ public class Main {
             throw new IllegalArgumentException("anzahlTage darf nicht groesser als die Anzahl der Gerichte sein.");
         }
 
+        // Kopie der Liste, damit die urspruengliche Reihenfolge nicht veraendert wird.
         List<Gericht> kopie = new ArrayList<>(gerichte);
         Collections.shuffle(kopie, random);
 
+        // Nimmt die ersten N Elemente aus der gemischten Liste.
         return new ArrayList<>(kopie.subList(0, anzahlTage));
     }
 
+    /**
+     * Formatiert die Ausgabe mehrerer Gerichte lesbar fuer das Terminal.
+     */
     private static String erstelleAusgabe(List<Gericht> gerichte) {
         return gerichte.isEmpty()
                 ? "Keine Gerichte vorhanden"

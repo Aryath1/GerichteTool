@@ -1,9 +1,12 @@
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 import java.util.List;
-import java.util.stream.Collectors;
 
+/**
+ * Datenmodell fuer ein Gericht aus der Datei `gerichte.json`.
+ */
 public class Gericht {
+    // Wird direkt aus dem JSON Feld "id" gelesen.
     public int id;
     public String name;
 
@@ -19,11 +22,16 @@ public class Gericht {
     @JsonProperty("Dauer")
     public String dauer;
 
+    // Leerer Konstruktor fuer Jackson (Deserialisierung).
     public Gericht() {
     }
 
+    /**
+     * Baut eine gut lesbare Textdarstellung fuer die Terminalausgabe.
+     */
     @Override
     public String toString() {
+        // Listen werden ohne eckige Klammern als CSV-Text formatiert.
         String zutatenText = formatListe(zutaten);
         String zubereitungText = formatListe(zubereitung);
 
@@ -36,10 +44,13 @@ public class Gericht {
                 "Dauer = " + dauer;
     }
 
+    /**
+     * Formatiert eine String-Liste als kommagetrennten Text.
+     */
     private static String formatListe(List<String> liste) {
         if (liste == null || liste.isEmpty()) {
             return "-";
         }
-        return liste.stream().collect(Collectors.joining(", "));
+        return String.join(", ", liste);
     }
 }
