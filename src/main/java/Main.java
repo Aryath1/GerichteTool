@@ -52,7 +52,7 @@ public class Main {
         int anzahlGerichte = auswahlGerichte.size();
         System.out.println("Geladene Gerichte gesamt (ohne Beispiel): " + anzahlGerichte);
 
-        // Schutz gegen ungueltige Tagesanzahl
+        // Schutz gegen ungueltige Tagesanzahl.
         if (anzahlTage <= 0) {
             System.out.println("Fehler: Die Anzahl der Tage muss groesser als 0 sein.");
             return;
